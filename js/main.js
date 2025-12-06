@@ -22,11 +22,13 @@ var doc=document,flower=doc.querySelector('.flower'),petalPartMarkup='<div class
   
   // Followers - Cambiar mensajes
   const messages = [
-    'Esta flor es para ti',
-    'Te quiero mucho',
-    'Sofy ❤️',
-    '¡Amo estar contigo!',
-    '¡Baby ❤️!'
+    'LLINELI',
+    'ME GUSTAS MUCHO',
+    '❤️💕❤️',
+    '¡Queria decirte!',
+    '¡Que...',
+    '¡Me encantaria!',
+    'Conocerte mejor💕!'
   ];
   
   var wrapper = document.querySelector('.wrapper');
